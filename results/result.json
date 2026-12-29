@@ -1,0 +1,17 @@
+{
+ "name": "xss4_seal",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "point mIoU (4 classes), linear probe",
+ "value": 0.4192,
+ "chance": 0.2745,
+ "first10_loss": 5.08967,
+ "last10_loss": 0.97921,
+ "gpu_h": 0.762,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 18:47",
+ "notes": "Seal (Liu et al. 2023): SLidR with semantic super-pixels and spatial consistency between two views of a segment. Workshop: segments from clustering of image features instead of a vision foundation model, no temporal term; class IoU [0.956, 0.412, 0.219, 0.089], reference [0.941, 0.11, 0.042, 0.005]; 11999 steps, batch 8; peak VRAM 7.2 GiB; seed 777"
+}
